@@ -1,0 +1,344 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.navbar {
+    position: sticky;
+    top:0;
+    z-index: 1000;
+  display: flex;
+  align-items: center;
+  background-color: #0f1011;
+  color: white;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  display: block;
+  padding: 14px 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links li a:hover {
+    color: #000;
+  background-color: #e88f4c;
+}
+
+.marquee {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+.marquee span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scrollText 15s linear infinite;
+  font-weight: bold;
+}
+
+@keyframes scrollText {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+.bg {
+    background-image: url("transport.jpg");
+    text-align: center;
+}
+.head {
+   color: #ccc;
+    font-size: 60px;
+    margin: auto;
+    padding-top: 45px;
+    font-family: "Inter";
+    font-weight: 900;
+}
+.quote {
+   
+    font-size: 15px;
+    font-weight: 600;
+    font-family: "Sans-Serif";
+    font-style: italic;
+    color: #ffc107;
+}
+
+.button {
+    height: 50px;
+    width: 100px;
+    font-size: 20px;
+    font-weight: 700;
+}
+.downarr {
+    height: 50px;
+    width: 50px;
+}
+.welhead {
+    font-family: "Caveat";
+    font-weight: bold;
+    font-size: 50px;
+}
+.container {
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff0db;
+   
+}
+.contain {
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: left;
+    background-color: white;
+    width: 1100px;
+}
+.form-group {
+    margin-bottom: 15px;
+    font-weight: 700;
+    font-family: "Cambria";
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+.form-group input[type="radio"] {
+    width: auto;
+}
+.form-group .inline {
+    display: inline-block;
+    width: auto;
+}
+.fixed {
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    z-index: 9999;
+}
+.form-group .inline input {
+    width: auto;
+}
+.form-group .inline label {
+    display: inline;
+}
+.total {
+    font-weight: bold;
+    margin-top: 20px;
+}
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.parallax {
+    background-color: blue;
+    height: 100%;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.colla {
+    text-align: right;
+}
+.cli-con {
+    background-color: white;
+    border-radius: 20px;
+    width: 300px;
+    height: 250px;
+    margin: 20px;
+    text-align: center;
+    padding: 10px
+}
+.bg2 {
+    background-color: #ffc107;
+    padding: 40px;
+    text-align: center;
+}
+.img-cli {
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    padding: 10px;
+}
+footer {
+    background-color: #f8f9fa;
+    padding: 40px 0;
+    margin-top: 40px;
+}
+footer .text-uppercase {
+    font-weight: bold;
+}
+footer a {
+    color: #333;
+    transition: color 0.3s;
+}
+footer a:hover {
+    color: #007bff;
+}
+.promo-item {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.branch-item {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 15px;
+    padding: 0px;
+    margin: 20px;
+    width: 250px;
+    padding-bottom: 30px;
+ 
+}
+.promo-item h3,
+.branch-item h3 {
+    font-weight: bold;
+}
+.promo-item p,
+.branch-item p {
+    margin: 10px 0;
+}
+.bg3 {
+    background-color: #f0f0f0;
+    padding: 50px 0;
+}
+.pla {
+    height: 200px;
+    width: 325px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.content {
+    padding: 20px;
+}
+.facility {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.containe {
+
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff0db;
+    text-align: left;
+    width: 700px;
+}
+.in {
+    height: 25px;
+}
+.offer {
+    height: 100px;
+}
+.logo {
+    height: 50px;
+}
+.right-align {
+    float: right;
+}
+.spe {
+    font-size: 55px;
+   
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-family: "Caveat";
+    font-weight: 900;
+}
+.room {
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+  }
+  .room img {
+    width: 500px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  .room-info {
+    flex: 1;
+  }
+  .room-info h3 {
+    margin-top: 0;
+  }
+  .room-info p {
+    margin: 5px 0;
+  }
+  .price {
+    color: #27ae60;
+    font-weight: bold;
+  }
+  .hotelbookhead {
+    font-size: 40px;
+    margin: auto;
+    font-family: "Caveat";
+    font-weight: bold;
+}
+footer {
+  background-color: #000;   /* black */
+  color: #fff;              /* white */
+}
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 20px;
+}
+
+.footer-column {
+  flex: 1 1 150px;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-column h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.footer-link {
+  color:#fff;  
+  margin: 4px 0;
+  text-decoration: none;
+  color: var(--footer-text);
+}
+
+.footer-link img {
+  width: 24px;
+  height: 24px;
+}

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Know Your Route — TN</title>
+  <style>
+     .caro{
+        width: 1300px;
+     }
+    .search-button input{
+        width: 170px;
+        height: 40px; }
+    .search-button button{
+        height: 40px;}
+    .search-button{       
+        margin-right: 0;
+        padding: 10px;
+        display: flex;
+     
+    padding-left: 770px;
+    }
+    
+    #button{
+        border-radius: 47%;
+        padding: 10px 20px;
+        background: green;
+        color: white;
+        margin-top: 10px;
+        border: none;
+        outline: none;
+        margin-left: 75px;
+
+    }
+    .bar{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  
+  top:0%;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover:not(.active) {
+  background-color: #111111;
+}
+
+ul li a.active {
+  background-color: #04AA6D;
+}
+
+
+    body, html {
+      
+      margin: 0; padding: 0; height: 100%;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #e9f8ff 0%, #f4f4f5 100%);
+      color: #222;
+    }
+    .card {
+      max-width: 760px;
+      background: rgba(255, 255, 255, 0.9);
+      margin: 40px auto;
+      padding: 22px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    }
+    h1 {
+      text-align: center;
+      color: #0b63c6;
+      font-size: 20px;
+      margin-bottom: 16px;
+    }
+    .row {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .col {
+      flex: 0 1 300px;
+      background: #f0f8ff;
+      padding: 16px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(11, 99, 198, 0.15);
+      display: flex;
+      flex-direction: column;
+    }
+    label { font-weight: 700; margin-bottom: 8px; color: #054a85; }
+    input[list] {
+      font-size: 15px;
+      padding: 12px 15px;
+      border-radius: 10px;
+      border: 2px solid #0b63c6;
+      background: #fff;
+      color: #0b3d91;
+      outline: none;
+    }
+    input[list]:focus {
+      border-color: #054a85;
+      background-color: #e6f2ff;
+      box-shadow: 0 0 10px rgba(11, 99, 198, 0.4);
+    }
+    button.primary {
+          display: block;
+  width: 220px;        /* or width: 100%; max-width: 280px; */
+  margin: 0 auto;      /* centers block-level element */
+  padding: 14px 0;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  background: #0b63c6;
+  color: #fff;
+  cursor: pointer;
+
+    }
+    button.primary:hover { background: #054a85; }
+    .bus-list { margin-top: 12px; }
+    .bus-item {
+      background: #f7f9fc;
+      border: 1px solid #e6eefc;
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .bus-item > div:first-child {
+      font-weight: 700;
+      color: #0b3d91;
+      display: flex;
+      justify-content: space-between;
+    }
+    .bus-item-meta { font-size: 13px; color: #444; }
+    .bus-options { gap: 10px; margin-top: 12px; display: none; gap: 18px; }
+    .btn-track, .btn-crowd {
+      flex: 1;
+      padding: 11px 16px;
+      border: none;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      color: white;
+    }
+    .btn-track { 
+       margin-right: 10px;
+      background: #28a745; }
+    .btn-track:hover { background: #1e7e34; }
+    .btn-crowd { background: #ff7a00; }
+    .btn-crowd:hover { background: #cc5f00; }
+    .muted { text-align: center; color: #666; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="bg">
+            
+                <h1 class="head">FIND YOUR ROUTE</h1>
+                <p class="quote">OFFICIAL GOVERMENT TRANSPORTATION AFFLIATED</p>
+             <br>
+        </div>
+     <div class="navbar">
+  <ul class="nav-links">
+    <li><a class="active" href="#home">HOME</a></li>
+    <li><a class="active" href="#about">ABOUT</a></li>
+  </ul>
+  <div class="marquee">
+    <span>Welcome to our Bus Tracking App — Real-time simulation at 60 km/h — Enjoy the demo!</span>
+  </div>
+</div>
+
+        <br><br>
+        <section id="home">
+  <main class="card">
+    <h1>Know Your Route — TN</h1>
+    <div class="row">
+      <div class="col">
+        <label for="from">From</label>
+        <input id="from" list="from-list" placeholder="Select source" autocomplete="off" />
+        <datalist id="from-list"></datalist>
+      </div>
+      <div class="col">
+        <label for="to">To</label>
+        <input id="to" list="to-list" placeholder="Select destination" autocomplete="off" />
+        <datalist id="to-list"></datalist>
+      </div>
+    </div>
+    <button class="primary" id="findBtn">Show Available Buses</button>
+    <div class="muted" id="routeNote">Select different From and To towns to view generated bus services.</div>
+    <section class="bus-list" id="busList"></section>
+  </main>
+
+  <script>
+    const townsWithCoords = {
+       "Erode": [11.3410, 77.7172],
+      "Perundurai": [11.3421, 77.5830],
+      "Gobichettipalayam": [11.4966, 77.4000],
+      "Sathyamangalam": [11.5321, 77.1693],
+      "Bhavani": [11.3504, 77.7460],
+      "Anthiyur": [11.2971, 77.8229],
+      "Chennimalai": [11.3017, 77.6700],
+      "Kodumudi": [11.1735, 77.7870],
+      "Modakurichi": [11.2400, 77.7500],
+      "Nasiyanur": [11.2951, 77.7333],
+      "Salem": [11.0669, 78.1500],
+      "Attur": [11.5604, 78.1405],
+      "Omalur": [11.6759, 78.1266],
+      "Mettur": [11.7924, 77.8255],
+      "Edappadi": [11.5018, 77.9953],
+      "Yercaud": [11.7519, 78.2280],
+      "Gangavalli": [11.5637, 78.2331],
+      "Pethanaickenpalayam": [11.4421, 78.0735],
+      "Vazhapadi": [11.6477, 78.1901],
+      "Namakkal": [11.2243, 78.1686],
+      "Rasipuram": [11.4919, 78.1372],
+      "Tiruchengode": [11.2854, 77.9703],
+      "Paramathi-Velur": [11.0894, 78.1866],
+      "Kumarapalayam": [11.2963, 77.9911],
+      "Senthamangalam": [11.7050, 78.2290],
+      "Thiruchengode (Town)": [11.2694, 77.8694],
+      "Tiruchirappalli": [10.7905, 78.7047],
+      "Srirangam": [10.8520, 78.6807],
+      "Lalgudi": [11.0457, 78.7260],
+      "Manapparai": [10.7390, 78.4800],
+      "Musiri": [11.0122, 78.4847],
+      "Thuraiyur": [11.1163, 78.4170],
+      "Lalgudi (Town)": [11.0339, 78.7163]
+    };
+    const towns = Object.keys(townsWithCoords);
+
+    function populateDatalists() {
+      const fromList = document.getElementById('from-list');
+      const toList = document.getElementById('to-list');
+      towns.forEach(town => {
+        fromList.appendChild(new Option(town, town));
+        toList.appendChild(new Option(town, town));
+      });
+    }
+    populateDatalists();
+
+    const prefixes = ["TNSTC","Kongu","GreenLine","BlueBird","Ultra Deluxe","Express","Rapid","CityLink"];
+    const suffixes = ["Express","Deluxe","Special","Rapid","Intercity","Connect","Super"];
+
+    function hashStr(str) {
+      let h = 0; for (let i = 0; i < str.length; i++) h = ((h << 5) - h) + str.charCodeAt(i);
+      return Math.abs(h);
+    }
+
+    function generateRandomTime() {
+      let hour = Math.floor(Math.random() * 12) + 1;
+      let min = Math.floor(Math.random() * 60);
+      let ampm = Math.random() > 0.5 ? 'AM' : 'PM';
+      return `${hour.toString().padStart(2,'0')}:${min.toString().padStart(2,'0')} ${ampm}`;
+    }
+
+    function generateRandomFare() {
+      return Math.floor(Math.random() * 11) + 10; // 10–20
+    }
+
+    function generateBuses(from, to, count = 6) {
+      const buses = [];
+      for (let i = 0; i < count; i++) {
+        const p = prefixes[(hashStr(from + to + i) + i) % prefixes.length];
+        const s = suffixes[(hashStr(to + from + i + 3) + i) % suffixes.length];
+        const num = 100 + ((hashStr(from + i + to) + i * 7) % 900);
+        buses.push({
+          name: `${p} ${from.substring(0,3).toUpperCase()}-${to.substring(0,3).toUpperCase()} ${s} ${num}`,
+          time: generateRandomTime(),
+          fare: generateRandomFare()
+        });
+      }
+      return buses;
+    }
+
+    const fromInput = document.getElementById('from');
+    const toInput = document.getElementById('to');
+    const findBtn = document.getElementById('findBtn');
+    const busList = document.getElementById('busList');
+    const routeNote = document.getElementById('routeNote');
+
+    window.addEventListener('DOMContentLoaded', () => {
+  const restore = sessionStorage.getItem('restore');
+  const savedFrom = sessionStorage.getItem('from');
+  const savedTo = sessionStorage.getItem('to');
+
+  if (savedFrom && savedTo) {
+    sessionStorage.removeItem('restore'); 
+    fromInput.value = savedFrom;
+    toInput.value = savedTo;
+
+    const buses = generateBuses(savedFrom, savedTo);
+    busList.innerHTML = "";
+    routeNote.textContent = `Showing ${buses.length} services from ${savedFrom} → ${savedTo}`;
+
+    buses.forEach((bus, idx) => {
+      const item = document.createElement('div');
+      item.className = 'bus-item';
+      item.tabIndex = 0;
+
+      const title = document.createElement('div');
+      title.innerHTML = `<span>${bus.name}</span><span>${bus.time} • ₹${bus.fare}</span>`;
+      item.appendChild(title);
+
+      const meta = document.createElement('div');
+      meta.className = 'bus-item-meta';
+      meta.textContent = `${savedFrom} → ${savedTo} • Service ${idx + 1}`;
+      item.appendChild(meta);
+
+      const optionsDiv = document.createElement('div');
+      optionsDiv.className = 'bus-options';
+
+      const trackBtn = document.createElement('button');
+      trackBtn.className = 'btn-track';
+      trackBtn.textContent = 'Track the Bus';
+      trackBtn.onclick = ev => {
+        ev.stopPropagation();
+        const f = townsWithCoords[savedFrom], t = townsWithCoords[savedTo];
+        window.location.href = `track.html?fromLat=${f[0]}&fromLng=${f[1]}&toLat=${t[0]}&toLng=${t[1]}&from=${encodeURIComponent(savedFrom)}&to=${encodeURIComponent(savedTo)}&bus=${encodeURIComponent(bus.name)}&time=${bus.time}&fare=${bus.fare}`;
+      };
+
+      const crowdBtn = document.createElement('button');
+      crowdBtn.className = 'btn-crowd';
+      crowdBtn.textContent = 'Know Your Crowd';
+      crowdBtn.onclick = ev => {
+        ev.stopPropagation();
+        sessionStorage.setItem('from', from);
+        sessionStorage.setItem('to', to);
+        sessionStorage.setItem('restore', 'true');
+         // ✅ Save full HTML
+        sessionStorage.setItem('routeNoteText', routeNote.textContent);
+        window.location.href = `crowd.html?from=${encodeURIComponent(savedFrom)}&to=${encodeURIComponent(savedTo)}&bus=${encodeURIComponent(bus.name)}&time=${bus.time}&fare=${bus.fare}`;
+      };
+
+      optionsDiv.appendChild(trackBtn);
+      optionsDiv.appendChild(crowdBtn);
+      item.appendChild(optionsDiv);
+
+      item.addEventListener('click', () => {
+        optionsDiv.style.display = optionsDiv.style.display === 'block' ? 'none' : 'block';
+      });
+
+      busList.appendChild(item);
+    });
+
+    sessionStorage.removeItem('from');
+    sessionStorage.removeItem('to');
+  }
+});
+    function resetResults() {
+      busList.innerHTML = "";
+      routeNote.textContent = "Select different From and To towns to view generated bus services.";
+    }
+    fromInput.addEventListener('input', resetResults);
+    toInput.addEventListener('input', resetResults);
+
+    findBtn.addEventListener('click', () => {
+      const from = fromInput.value.trim();
+      const to = toInput.value.trim();
+      busList.innerHTML = "";
+      routeNote.textContent = "";
+
+      if (!from || !to || from === to || !towns.includes(from) || !towns.includes(to)) {
+        routeNote.textContent = "Please choose valid and different From and To.";
+        return;
+      }
+
+      const buses = generateBuses(from, to);
+      const header = document.createElement('div');
+      header.className = 'muted';
+      header.textContent = `Showing ${buses.length} services from ${from} → ${to}`;
+      busList.appendChild(header);
+
+      buses.forEach((bus, idx) => {
+        const item = document.createElement('div');
+        item.className = 'bus-item';
+        item.tabIndex = 0;
+
+        // Title row → Name + (Time | Fare)
+        const title = document.createElement('div');
+        title.innerHTML = `<span>${bus.name}</span><span>${bus.time} • ₹${bus.fare}</span>`;
+        item.appendChild(title);
+
+        const meta = document.createElement('div');
+        meta.className = 'bus-item-meta';
+        meta.textContent = `${from} → ${to} • Service ${idx+1}`;
+        item.appendChild(meta);
+
+        const optionsDiv = document.createElement('div');
+        optionsDiv.className = 'bus-options';
+
+        const trackBtn = document.createElement('button');
+        trackBtn.className = 'btn-track';
+        trackBtn.textContent = 'Track the Bus';
+        trackBtn.onclick = ev => {
+          ev.stopPropagation();
+          const f = townsWithCoords[from], t = townsWithCoords[to];
+          window.location.href = `track.html?fromLat=${f[0]}&fromLng=${f[1]}&toLat=${t[0]}&toLng=${t[1]}&from=${encodeURIComponent(from)}&to=${encodeURIComponent(to)}&bus=${encodeURIComponent(bus.name)}&time=${bus.time}&fare=${bus.fare}`;
+        };
+
+        const crowdBtn = document.createElement('button');
+        crowdBtn.className = 'btn-crowd';
+        crowdBtn.textContent = 'Know Your Crowd';
+        crowdBtn.onclick = ev => {
+          ev.stopPropagation();
+          window.location.href = `crowd.html?from=${encodeURIComponent(from)}&to=${encodeURIComponent(to)}&bus=${encodeURIComponent(bus.name)}&time=${bus.time}&fare=${bus.fare}`;
+        };
+
+        optionsDiv.appendChild(trackBtn);
+        optionsDiv.appendChild(crowdBtn);
+        item.appendChild(optionsDiv);
+
+        item.addEventListener('click', () => {
+          optionsDiv.style.display = optionsDiv.style.display === 'block' ? 'none' : 'block';
+        });
+        busList.appendChild(item);
+      });
+    });
+  </script>
+  <section id="about">
+  <footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Company</h4>
+      <a href="#" class="footer-link">About</a>
+      <a href="#" class="footer-link">Mission</a>
+      <a href="#" class="footer-link">Services</a>
+      <a href="#" class="footer-link">Social</a>
+      <a href="#" class="footer-link">Get in touch</a>
+    </div>
+    <div class="footer-column">
+      <h4>Products</h4>
+      <a href="#" class="footer-link">About</a>
+      <a href="#" class="footer-link">Mission</a>
+      <a href="#" class="footer-link">Services</a>
+      <a href="#" class="footer-link">Social</a>
+      <a href="#" class="footer-link">Get in touch</a>
+    </div>
+    <div class="footer-column">
+      <h4>Accounts</h4>
+      <a href="#" class="footer-link">About</a>
+      <a href="#" class="footer-link">Mission</a>
+      <a href="#" class="footer-link">Services</a>
+      <a href="#" class="footer-link">Social</a>
+      <a href="#" class="footer-link">Get in touch</a>
+    </div>
+    <div class="footer-column">
+      <h4>Resources</h4>
+      <a href="#" class="footer-link">Webmail</a>
+      <a href="#" class="footer-link">Reference code</a>
+      <a href="#" class="footer-link">WHOIS lookup</a>
+      <a href="#" class="footer-link">Site map</a>
+      <a href="#" class="footer-link">Web templates</a>
+      <a href="#" class="footer-link">Email templates</a>
+    </div>
+    <div class="footer-column">
+      <h4>Support</h4>
+      <a href="#" class="footer-link">Contact us</a>
+      <a href="#" class="footer-link">Web chat</a>
+      <a href="#" class="footer-link">Open ticket</a>
+    </div>
+ 
+  </div>
+</footer>
+</body>
+</html>
